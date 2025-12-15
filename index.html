@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1100"> 
+    <title>gilabobo | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dark-theme"> 
+
+    <canvas id="binary-canvas"></canvas>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">MY<span>PORTFOLIO</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">About</a></li>
+                <li><a href="#journal">Journal</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#certifications">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="theme-toggle" class="theme-btn"><i class="fas fa-moon"></i></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="section">
+        <div class="home-container">
+            <div class="home-text">
+                <p class="status-indicator">● AVAILABLE FOR PROJECTS</p>
+                <h1>GIL JR, B. ABULE</h1>
+                <h2 class="job-title"><span id="typewriter"></span><span class="cursor">|</span></h2>
+                <p class="intro-text">I develop interactive, accessible, and responsive web applications that prioritize usability and performance. Currently an IT student at Holy Cross of Davao College.</p>
+                
+                <div class="tech-stack">
+                    <span class="tag">HTML</span> 
+                    <span class="tag">CSS</span> 
+                    <span class="tag">JavaScript</span> 
+                    <span class="tag">React</span> 
+                    <span class="tag">Next.js</span> 
+                    <span class="tag">MySQL</span> 
+                    <span class="tag">Node.js</span>
+                </div>
+            </div>
+            <div class="home-image-wrapper">
+                <div class="img-glow">
+                    <img src="images/1.jpg" alt="Profile Picture" class="profile-img">
+                </div>
+                <p class="quote">"Ex Fide Ad Veritatem"</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="journal" class="section">
+        <h2 class="purple-header">Journal</h2>
+        <div class="journal-grid">
+            <article class="card">
+                <div class="journal-mini-carousel-wrapper">
+                    <button class="journal-nav-btn left" onclick="sideScroll(this, 'left')">‹</button>
+                    <div class="journal-mini-carousel" data-pos="0">
+                        <img src="images/15.jpg" alt="PLDT 1" class="journal-img">
+                        <img src="images/24.jpg" alt="PLDT 2" class="journal-img">
+                    </div>
+                    <button class="journal-nav-btn right" onclick="sideScroll(this, 'right')">›</button>
+                </div>
+                <div class="card-content">
+                    <div class="card-header"><h3>PLDT</h3><span class="date">2025</span></div>
+                    <p class="job-desc">Leading telecommunications provider delivering fixed broadband and enterprise solutions.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="journal-mini-carousel-wrapper">
+                    <button class="journal-nav-btn left" onclick="sideScroll(this, 'left')">‹</button>
+                    <div class="journal-mini-carousel" data-pos="0">
+                        <img src="images/4.jpg" alt="VITRO 1" class="journal-img">
+                        <img src="images/23.jpg" alt="VITRO 2" class="journal-img">
+                    </div>
+                    <button class="journal-nav-btn right" onclick="sideScroll(this, 'right')">›</button>
+                </div>
+                <div class="card-content">
+                    <div class="card-header"><h3>VITRO DATA CENTER</h3><span class="date">2025</span></div>
+                    <p class="job-desc">State-of-the-art hyperscale data center providing secure digital infrastructure.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="journal-mini-carousel-wrapper">
+                    <button class="journal-nav-btn left" onclick="sideScroll(this, 'left')">‹</button>
+                    <div class="journal-mini-carousel" data-pos="0">
+                        <img src="images/13.jpg" alt="JAIROSOFT 1" class="journal-img">
+                        <img src="images/jairo.jpg" alt="JAIROSOFT 2" class="journal-img">
+                    </div>
+                    <button class="journal-nav-btn right" onclick="sideScroll(this, 'right')">›</button>
+                </div>
+                <div class="card-content">
+                    <div class="card-header"><h3>JAIROSOFT</h3><span class="date">2025</span></div>
+                    <p class="job-desc">Software development company focused on building innovative digital solutions.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="journal-mini-carousel-wrapper">
+                    <button class="journal-nav-btn left" onclick="sideScroll(this, 'left')">‹</button>
+                    <div class="journal-mini-carousel" data-pos="0">
+                        <img src="images/11.jpg" alt="CDRRMO 1" class="journal-img">
+                        <img src="images/cdrrmo.jpg" alt="CDRRMO 2" class="journal-img">
+                    </div>
+                    <button class="journal-nav-btn right" onclick="sideScroll(this, 'right')">›</button>
+                </div>
+                <div class="card-content">
+                    <div class="card-header"><h3>CDRRMO</h3><span class="date">2025</span></div>
+                    <p class="job-desc">Responsible for planning and implementing disaster preparedness and response.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="purple-header">Projects</h2>
+        <div class="journal-grid">
+            <article class="card project-info-card" 
+                     data-title="Project Alpha" 
+                     data-desc="Detailed intelligence on Project Alpha: A comprehensive web application featuring full CRUD capabilities, secure user authentication, and high-performance server-side rendering.">
+                <div class="project-img-container">
+                    <img src="images/project1.jpg" alt="Project 1" class="project-preview-img">
+                </div>
+                <div class="card-content">
+                    <div class="card-header"><h3>Inventory Management System for GangGang Chicken</h3></div>
+                    <p class="job-desc">An inventory management system for tracking products, stock levels, and inventory transactions for GangGang Chicken.</p>
+                </div>
+            </article>
+
+            <article class="card project-info-card" 
+                     data-title="Project Beta" 
+                     data-desc="Mission Briefing for Project Beta: Focused on responsive UI/UX systems. Implements real-time data streaming and cyberpunk-inspired visualization components.">
+                 <div class="project-img-container">
+                    <img src="images/project2.jpg" alt="Project 2" class="project-preview-img">
+                </div>
+                <div class="card-content">
+                    <div class="card-header"><h3>Eventify</h3></div>
+                    <p class="job-desc">Eventify is a platform designed to simplify event management, helping users plan, organize, and track events efficiently.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <h2 class="purple-header">Gallery</h2>
+        <p class="gallery-sub">A collection of photo captures from Davao Educational Tour</p>
+        <div class="carousel-viewport" id="carouselViewport">
+            <div class="carousel-track" id="carouselTrack">
+                <div class="carousel-item"><img src="images/2.jpg" alt="P1"></div>
+                <div class="carousel-item"><img src="images/3.jpg" alt="P2"></div>
+                <div class="carousel-item"><img src="images/5.jpg" alt="P4"></div>
+                <div class="carousel-item"><img src="images/6.jpg" alt="P5"></div>
+                <div class="carousel-item"><img src="images/7.jpg" alt="P6"></div>
+                <div class="carousel-item"><img src="images/8.jpg" alt="P7"></div>
+                <div class="carousel-item"><img src="images/9.jpg" alt="P8"></div>
+                <div class="carousel-item"><img src="images/10.jpg" alt="P9"></div>
+                <div class="carousel-item"><img src="images/16.jpg" alt="P10"></div>
+                <div class="carousel-item"><img src="images/17.jpg" alt="P11"></div>
+                <div class="carousel-item"><img src="images/18.jpg" alt="P12"></div>
+                <div class="carousel-item"><img src="images/19.jpg" alt="P13"></div>
+                <div class="carousel-item"><img src="images/20.jpg" alt="P14"></div>
+                <div class="carousel-item"><img src="images/22.jpg" alt="P15"></div>
+            </div>
+        </div>
+        <p class="drag-hint"><i class="fas fa-arrows-alt-h"></i> CLICK AND DRAG TO EXPLORE</p>
+    </section>
+
+    <section id="certifications" class="section">
+        <h2 class="purple-header">Certifications</h2>
+        <div class="cert-grid">
+            <div class="cert-card">
+                <div class="cert-img-container">
+                    <img src="images/cert3.jpg" alt="Cert 1" class="cert-img">
+                </div>
+                <div class="cert-info">
+                    <h3>CodeChum</h3>
+                    <p>I earned a CC105 certification demonstrating foundational programming skills.</p>
+                </div>
+            </div>
+            <div class="cert-card">
+                <div class="cert-img-container">
+                    <img src="images/cert2.jpg" alt="Cert 2" class="cert-img">
+                </div>
+                <div class="cert-info">
+                    <h3>Davao Educational Tour</h3>
+                    <p>Educational Tour certification highlighting hands-on learning and industry exposure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2 class="purple-header no-border">Contact Me</h2>
+                <p class="contact-description">I am currently available for new projects and actively seeking development roles. If you have an exciting position or a freelance gig, please provide details below.</p>
+                <div class="contact-details">
+                    <div class="email-social-row">
+                        <div class="email-text-group">
+                            <i class="fas fa-envelope"></i> 
+                            <a href="mailto:gil.abule@hcdc.edu.ph" class="email-text">gil.abule@hcdc.edu.ph</a>
+                        </div>
+                        <div class="inline-socials">
+                            <a href="https://github.com/gilabule" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="https://www.facebook.com/Abule0909" target="_blank"><i class="fab fa-facebook"></i></a>
+                            <a href="https://www.instagram.com/gilaboboo/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <p class="location-text"><i class="fas fa-map-marker-alt"></i> Davao City, Philippines</p>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <div class="input-group"><label>NAME</label><input type="text" id="name" placeholder="Full Name" required></div>
+                    <div class="input-group"><label>EMAIL</label><input type="email" id="email" placeholder="Email Address" required></div>
+                    <div class="input-group"><label>MESSAGE</label><textarea id="message" rows="4" placeholder="Your message here..." required></textarea></div>
+                    <button type="submit" class="submit-btn">SEND_MESSAGE</button>
+                </form>
+                <div id="form-status" class="status-msg"></div>
+            </div>
+        </div>
+    </section>
+
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="fullImage">
+    </div>
+
+    <div id="projectInfoModal" class="modal">
+        <div class="project-modal-window">
+            <span class="close-project-window">&times;</span>
+            <img id="projectInfoImg" src="" alt="Project Image">
+            <div class="project-info-content">
+                <h2 id="projectInfoTitle" class="purple-header no-border">Project Title</h2>
+                <p id="projectInfoDesc">Project Description</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 GIL JR, B. ABULE. Built with Passion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
